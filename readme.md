@@ -64,8 +64,8 @@
 | **OS** | Windows 11 |
 | **터미널** | WSL2 - Ubuntu 22.04 |
 | **Docker** | Docker Desktop (Windows) |
-| **Docker 버전** | `docker --version` 결과 기재 |
-| **Git 버전** | `git --version` 결과 기재 |
+| **Docker 버전** | `docker 29.3.1,`  |
+| **Git 버전** | `git --version` |
 | **에디터** | VS Code |
 
 ```bash
