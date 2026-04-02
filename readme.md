@@ -618,7 +618,7 @@ git add .
 git commit -m "첫 번째 커밋: 개발 워크스테이션 구축 완료"
 git remote add origin https://github.com/내아이디/docker-practice.git
 git remote -v
-```
+``` 
 ```
 origin  https://github.com/내아이디/docker-practice.git (fetch)
 origin  https://github.com/내아이디/docker-practice.git (push) ✅
